@@ -1,0 +1,64 @@
+/* Plain, early-web style. No frameworks. */
+body {
+  margin: 0;
+  padding: 24px 16px 48px;
+  background: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 18px;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+a:link    { color: #0000ee; }
+a:visited { color: #551a8b; }
+a:hover   { color: #ee0000; }
+
+h1 { font-size: 30px; margin: 0 0 4px; font-weight: bold; }
+h2 { font-size: 22px; margin: 24px 0 8px; }
+
+hr {
+  border: 0;
+  border-top: 1px solid #808080;
+  margin: 20px 0;
+}
+
+.nav { font-size: 16px; }
+
+/* Header: photo box on the left, name on the right (stacks on phones) */
+.header { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+
+.head-box {
+  width: 240px;
+  height: 240px;
+  flex: none;
+}
+
+.head-box model-viewer,
+.head-box img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  --poster-color: transparent;
+}
+
+/* No box: soft oval fade on every side so nothing ends in a straight line */
+.head-box {
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+}
+.head-box model-viewer:focus,
+.head-box model-viewer:focus-visible { outline: none; }
+
+
+ul { padding-left: 24px; }
+li { margin-bottom: 4px; }
+
+.footer { font-size: 13px; color: #555555; }

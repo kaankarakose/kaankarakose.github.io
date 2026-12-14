@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaan Karaköse</title>
+  <meta name="description" content="Kaan Karaköse, personal homepage.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5F3M0GKDZC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5F3M0GKDZC', { anonymize_ip: true });
+  </script>
+</head>
+<body>
+<div class="page">
+
+  <p class="nav"><b>Home</b> | <a href="/cv/">CV</a></p>
+  <hr>
+
+  <div class="header">
+    <div class="head-box">
+      <model-viewer
+        src="/files/3d/pp.glb"
+        poster="/images/pp.png"
+        alt="3D model of Kaan Karaköse's head"
+        auto-rotate
+        auto-rotate-delay="0"
+        rotation-per-second="20deg"
+        camera-controls
+        disable-zoom
+        touch-action="pan-y"
+        interaction-prompt="none"
+        camera-orbit="0deg 75deg 2.2m"
+        exposure="2"
+        loading="eager">
+      </model-viewer>
+      <noscript><img src="/images/pp.png" alt="Kaan Karaköse"></noscript>
+    </div>
+    <div>
+      <h1>Kaan Karaköse</h1>
+      <div>Budapest</div>
+    </div>
+  </div>
+
+  <hr>
+
+  <p>
+    Thinking in systems &mdash; how things connect, why people assume what they assume,
+    where the model breaks from reality.
+  </p>
+  <p>
+    Comfortable in ambiguity; that's where the interesting problems live.
+  </p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="/cv/">Curriculum Vitae</a></li>
+    <li><a href="https://scholar.google.com/citations?user=Y1ju0ikAAAAJ&amp;hl=en">Google Scholar</a></li>
+    <li><a href="https://github.com/kaankarakose">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/kaankarakose">LinkedIn</a></li>
+    <li><a href="https://orcid.org/0000-0002-4136-7592">ORCID</a></li>
+    <li><a href="https://steamcommunity.com/id/jarles13">Steam</a></li>
+  </ul>
+
+  <hr>
+  <p class="footer">Last updated: December 2026</p>
+
+</div>
+</body>
+</html>
