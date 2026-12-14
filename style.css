@@ -54,8 +54,8 @@ hr {
   -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
   mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
 }
-.head-box model-viewer:focus,
-.head-box model-viewer:focus-visible { outline: none; }
+/* Display only: no dragging, clicking or focusing the head */
+.head-box model-viewer { pointer-events: none; }
 
 
 ul { padding-left: 24px; }
